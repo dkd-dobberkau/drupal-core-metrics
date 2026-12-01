@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T05:33:02.412416",
+  "generated": "2026-12-01T13:31:11.260733",
   "commitsMonthly": [
     {
       "date": "2000-05",
@@ -2539,11 +2539,19 @@
     },
     {
       "date": "2026-11",
-      "total": 156,
-      "features": 3,
-      "bugs": 58,
-      "maintenance": 90,
+      "total": 175,
+      "features": 4,
+      "bugs": 70,
+      "maintenance": 96,
       "unknown": 5
+    },
+    {
+      "date": "2026-12",
+      "total": 11,
+      "features": 0,
+      "bugs": 7,
+      "maintenance": 4,
+      "unknown": 0
     }
   ],
   "snapshots": [
@@ -137672,11 +137680,11 @@
       ]
     },
     {
-      "date": "2026-11",
-      "commit": "d605fd0c",
+      "date": "2026-12",
+      "commit": "f4cce294",
       "production": {
-        "loc": 289044,
-        "functions": 22761,
+        "loc": 289117,
+        "functions": 22764,
         "ccn": {
           "avg": 2.5,
           "p95": 8
@@ -137685,7 +137693,7 @@
           "avg": 87,
           "p5": 84
         },
-        "antipatterns": 66.9
+        "antipatterns": 66.8
       },
       "testLoc": 560,
       "surfaceArea": {
@@ -141698,8 +141706,8 @@
       },
       "antipatterns": {
         "magicKeys": 10109,
-        "deepArrays": 6993,
-        "serviceLocators": 2328
+        "deepArrays": 6996,
+        "serviceLocators": 2324
       },
       "hotspots": [
         {
@@ -142106,6 +142114,176 @@
     }
   ],
   "commits": [
+    {
+      "hash": "f4cce29451c",
+      "date": "Dec 01, 2026",
+      "type": "Bug",
+      "message": "fix: #3631998 Overwrite protection lost for plural formulas due to dead code",
+      "locDelta": 0,
+      "ccnDelta": 0,
+      "miDelta": 0,
+      "antipatternsDelta": -1
+    },
+    {
+      "hash": "3478bd5e511",
+      "date": "Dec 01, 2026",
+      "type": "Maintenance",
+      "message": "perf: #3612804 Reduce ComposerInspector/ComposerValidator work in package_manage",
+      "locDelta": 16,
+      "ccnDelta": 8,
+      "miDelta": -16,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "ca50a174e98",
+      "date": "Dec 01, 2026",
+      "type": "Bug",
+      "message": "fix: #3433048 Clicking cancel on the delete view confirmation page should redire",
+      "locDelta": 6,
+      "ccnDelta": 0,
+      "miDelta": -1,
+      "antipatternsDelta": 2
+    },
+    {
+      "hash": "edf9c2c610b",
+      "date": "Dec 01, 2026",
+      "type": "Bug",
+      "message": "fix: #3171154 Cannot upload files if file--file resource type has been aliased.",
+      "locDelta": 7,
+      "ccnDelta": 2,
+      "miDelta": 0,
+      "antipatternsDelta": 1
+    },
+    {
+      "hash": "66d83d6c87e",
+      "date": "Dec 01, 2026",
+      "type": "Bug",
+      "message": "fix: #3376622 CssCollectionGrouper should respect media property from CSS asset ",
+      "locDelta": 2,
+      "ccnDelta": 2,
+      "miDelta": -1,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "cab237379be",
+      "date": "Dec 01, 2026",
+      "type": "Bug",
+      "message": "fix: #3631576 Locale requests English translation files from drupal.org again",
+      "locDelta": 0,
+      "ccnDelta": 1,
+      "miDelta": 0,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "6a4c63824ca",
+      "date": "Dec 01, 2026",
+      "type": "Bug",
+      "message": "fix: #3633898 [regression] Fieldgroup CSS not attached to composite form element",
+      "locDelta": 1,
+      "ccnDelta": 0,
+      "miDelta": 0,
+      "antipatternsDelta": 1
+    },
+    {
+      "hash": "8396ae10324",
+      "date": "Nov 30, 2026",
+      "type": "Feature",
+      "message": "feat: #3638095 Allow the dr console application to boot a kernel class other tha",
+      "locDelta": 4,
+      "ccnDelta": 4,
+      "miDelta": -4,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "8b92958a875",
+      "date": "Nov 30, 2026",
+      "type": "Maintenance",
+      "message": "task: #3637858 Replace service ID strings with class constants in the file modul",
+      "locDelta": 18,
+      "ccnDelta": 0,
+      "miDelta": 0,
+      "antipatternsDelta": -1
+    },
+    {
+      "hash": "7d454257a03",
+      "date": "Nov 30, 2026",
+      "type": "Bug",
+      "message": "fix: #3638040 Views custom URLs prefixed with / don't work in subdirectories",
+      "locDelta": 10,
+      "ccnDelta": 1,
+      "miDelta": -4,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "3d91795126f",
+      "date": "Nov 30, 2026",
+      "type": "Bug",
+      "message": "fix: #3626369 Remove the GotoAction response listener after applying the redirec",
+      "locDelta": 6,
+      "ccnDelta": 1,
+      "miDelta": -4,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "53805c73b8f",
+      "date": "Nov 30, 2026",
+      "type": "Bug",
+      "message": "fix: #3637468 Undefined array key metadata",
+      "locDelta": 2,
+      "ccnDelta": 1,
+      "miDelta": -1,
+      "antipatternsDelta": -1
+    },
+    {
+      "hash": "dde796abd6b",
+      "date": "Nov 30, 2026",
+      "type": "Bug",
+      "message": "fix: #3619947 Sorting an entity query by the ID key inverts the result keys in a",
+      "locDelta": 6,
+      "ccnDelta": 2,
+      "miDelta": 0,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "4f93ee99767",
+      "date": "Nov 30, 2026",
+      "type": "Bug",
+      "message": "fix: #2552163 Do not use FormattableMarkup in exceptions, trigger_error, and deb",
+      "locDelta": -23,
+      "ccnDelta": 0,
+      "miDelta": 7,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "6bfb59167c1",
+      "date": "Nov 30, 2026",
+      "type": "Maintenance",
+      "message": "task: #3637868  Inject services in place of \\Drupal calls in file module hook cl",
+      "locDelta": 8,
+      "ccnDelta": 2,
+      "miDelta": 0,
+      "antipatternsDelta": -4
+    },
+    {
+      "hash": "4e782b85e7d",
+      "date": "Nov 30, 2026",
+      "type": "Maintenance",
+      "message": "task: #3086942 Only list uninstalled dependencies on the experimental theme conf",
+      "locDelta": 4,
+      "ccnDelta": 0,
+      "miDelta": -1,
+      "antipatternsDelta": -1
+    },
+    {
+      "hash": "8af92e0d3fa",
+      "date": "Nov 30, 2026",
+      "type": "Bug",
+      "message": "fix: #3049125 Language switcher block is an unlabelled navigation landmark regio",
+      "locDelta": 4,
+      "ccnDelta": 5,
+      "miDelta": 0,
+      "antipatternsDelta": -1
+    },
     {
       "hash": "d605fd0cc77",
       "date": "Nov 29, 2026",
@@ -142935,176 +143113,6 @@
       "ccnDelta": 7,
       "miDelta": -4,
       "antipatternsDelta": 1
-    },
-    {
-      "hash": "073a7d38198",
-      "date": "Oct 01, 2026",
-      "type": "Maintenance",
-      "message": "task: #3627134 Delete WorkspacesRequirements",
-      "locDelta": -19,
-      "ccnDelta": -2,
-      "miDelta": 0,
-      "antipatternsDelta": 0
-    },
-    {
-      "hash": "233ec1d96a1",
-      "date": "Sep 30, 2026",
-      "type": "Feature",
-      "message": "feat: #3446354 Create a simple class to allow discovering recipes in the file sy",
-      "locDelta": 68,
-      "ccnDelta": 13,
-      "miDelta": -4,
-      "antipatternsDelta": 0
-    },
-    {
-      "hash": "c1ccef96a65",
-      "date": "Sep 29, 2026",
-      "type": "Maintenance",
-      "message": "task: #3507570 Allow recipe to add multiple buttons to CKEditor toolbar",
-      "locDelta": 24,
-      "ccnDelta": 14,
-      "miDelta": -6,
-      "antipatternsDelta": 1
-    },
-    {
-      "hash": "7dd6a4c9d48",
-      "date": "Sep 29, 2026",
-      "type": "Maintenance",
-      "message": "task: #3465228 Twig disallows dashes in variable names, so SDC should disallow i",
-      "locDelta": 11,
-      "ccnDelta": 1,
-      "miDelta": -3,
-      "antipatternsDelta": -1
-    },
-    {
-      "hash": "c321043bb82",
-      "date": "Sep 28, 2026",
-      "type": "Maintenance",
-      "message": "task: #3557481 Convert hook_schema() implementations to SchemaDefinition - regul",
-      "locDelta": 150,
-      "ccnDelta": 9,
-      "miDelta": -22,
-      "antipatternsDelta": -68
-    },
-    {
-      "hash": "b4659e2c479",
-      "date": "Sep 25, 2026",
-      "type": "Bug",
-      "message": "fix: #3625969 Twig's 3.30 TypeError: Twig\\Runtime\\EscaperRuntime::escape(): Argu",
-      "locDelta": 7,
-      "ccnDelta": 2,
-      "miDelta": 2,
-      "antipatternsDelta": 0
-    },
-    {
-      "hash": "be4d7799375",
-      "date": "Sep 24, 2026",
-      "type": "Maintenance",
-      "message": "task: #3581349 Remove Syndicate block config",
-      "locDelta": 10,
-      "ccnDelta": 2,
-      "miDelta": 0,
-      "antipatternsDelta": 0
-    },
-    {
-      "hash": "943691da185",
-      "date": "Sep 24, 2026",
-      "type": "Bug",
-      "message": "fix: #3625553 Use MAJOR.x-dev for generated dev-main aliases so release branches",
-      "locDelta": 3,
-      "ccnDelta": 1,
-      "miDelta": 0,
-      "antipatternsDelta": 0
-    },
-    {
-      "hash": "b50fd004981",
-      "date": "Sep 24, 2026",
-      "type": "Bug",
-      "message": "fix: #3095257 Option for _none is removed once a field has a value and can cause",
-      "locDelta": -1,
-      "ccnDelta": 1,
-      "miDelta": -1,
-      "antipatternsDelta": -1
-    },
-    {
-      "hash": "903f52ddb97",
-      "date": "Sep 24, 2026",
-      "type": "Maintenance",
-      "message": "task: #3037054 Deprecate drupal_static_reset() and drupal_static()",
-      "locDelta": 38,
-      "ccnDelta": 12,
-      "miDelta": -21,
-      "antipatternsDelta": 12
-    },
-    {
-      "hash": "eaba66f4188",
-      "date": "Sep 21, 2026",
-      "type": "Bug",
-      "message": "fix: #3618586 default_admin loses the footer group on forms that set #tree, sile",
-      "locDelta": 1,
-      "ccnDelta": 0,
-      "miDelta": 0,
-      "antipatternsDelta": 2
-    },
-    {
-      "hash": "8eaf82d7b4f",
-      "date": "Sep 21, 2026",
-      "type": "Maintenance",
-      "message": "task: #3584639 Remove the Claro theme",
-      "locDelta": -1336,
-      "ccnDelta": -402,
-      "miDelta": 390,
-      "antipatternsDelta": -414
-    },
-    {
-      "hash": "c30d609d24c",
-      "date": "Sep 20, 2026",
-      "type": "Maintenance",
-      "message": "task: #3516706 Disallow dangerous filenames e.g. command injection characters",
-      "locDelta": 13,
-      "ccnDelta": 2,
-      "miDelta": -3,
-      "antipatternsDelta": 0
-    },
-    {
-      "hash": "64a266aae44",
-      "date": "Sep 20, 2026",
-      "type": "Maintenance",
-      "message": "task: #3586217 Remove the Search module",
-      "locDelta": -3920,
-      "ccnDelta": -639,
-      "miDelta": 809,
-      "antipatternsDelta": -310
-    },
-    {
-      "hash": "8d87e802721",
-      "date": "Sep 19, 2026",
-      "type": "Maintenance",
-      "message": "task: #3595089 Remove the Olivero theme",
-      "locDelta": -615,
-      "ccnDelta": -139,
-      "miDelta": 124,
-      "antipatternsDelta": -193
-    },
-    {
-      "hash": "9070164623d",
-      "date": "Sep 17, 2026",
-      "type": "Maintenance",
-      "message": "task: #3623097 Remove remaining Gin and Claro implementation names from Default ",
-      "locDelta": 27,
-      "ccnDelta": 11,
-      "miDelta": -10,
-      "antipatternsDelta": 3
-    },
-    {
-      "hash": "fa86f491c55",
-      "date": "Sep 15, 2026",
-      "type": "Maintenance",
-      "message": "task: #3586211 Remove the Toolbar module",
-      "locDelta": -993,
-      "ccnDelta": -110,
-      "miDelta": 241,
-      "antipatternsDelta": -249
     }
   ],
   "commitsPerYear": [
@@ -143214,7 +143222,7 @@
     },
     {
       "year": 2026,
-      "commits": 1687
+      "commits": 1717
     }
   ]
 }
