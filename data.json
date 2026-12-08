@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T05:47:23.345957",
+  "generated": "2026-12-08T09:31:48.753045",
   "commitsMonthly": [
     {
       "date": "2000-05",
@@ -2547,10 +2547,10 @@
     },
     {
       "date": "2026-12",
-      "total": 46,
+      "total": 56,
       "features": 1,
-      "bugs": 22,
-      "maintenance": 23,
+      "bugs": 30,
+      "maintenance": 25,
       "unknown": 0
     }
   ],
@@ -137681,10 +137681,10 @@
     },
     {
       "date": "2026-12",
-      "commit": "fae25858",
+      "commit": "db6cf3a0",
       "production": {
-        "loc": 288950,
-        "functions": 22758,
+        "loc": 288976,
+        "functions": 22759,
         "ccn": {
           "avg": 2.5,
           "p95": 8
@@ -141707,7 +141707,7 @@
       "antipatterns": {
         "magicKeys": 10111,
         "deepArrays": 6999,
-        "serviceLocators": 2313
+        "serviceLocators": 2315
       },
       "hotspots": [
         {
@@ -141841,9 +141841,9 @@
         {
           "name": "LibraryDiscoveryParser::buildByExtension",
           "file": "lib/Drupal/Core/Asset/LibraryDiscoveryParser.php",
-          "ccn": 46,
-          "loc": 129,
-          "mi": 48,
+          "ccn": 47,
+          "loc": 139,
+          "mi": 46,
           "antipatterns": 0
         },
         {
@@ -142114,6 +142114,46 @@
     }
   ],
   "commits": [
+    {
+      "hash": "db6cf3a0df7",
+      "date": "Dec 08, 2026",
+      "type": "Bug",
+      "message": "fix: #3574003 Manually include install files for legacy hooks like requirements ",
+      "locDelta": 6,
+      "ccnDelta": 2,
+      "miDelta": -2,
+      "antipatternsDelta": 2
+    },
+    {
+      "hash": "9565581cf3b",
+      "date": "Dec 07, 2026",
+      "type": "Bug",
+      "message": "fix: #3643924 [PHP 8.5] WidgetPluginManager passes a NULL plugin ID for field ty",
+      "locDelta": 0,
+      "ccnDelta": 5,
+      "miDelta": -1,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "621f8b1aba5",
+      "date": "Dec 07, 2026",
+      "type": "Bug",
+      "message": "fix: #3642203 Deprecate and ignore custom weights for assets in libraries",
+      "locDelta": 10,
+      "ccnDelta": 1,
+      "miDelta": -2,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "cb56d22dc6a",
+      "date": "Dec 07, 2026",
+      "type": "Bug",
+      "message": "fix: #3587794 Missing flood control in password reset routes",
+      "locDelta": 9,
+      "ccnDelta": 2,
+      "miDelta": -4,
+      "antipatternsDelta": 0
+    },
     {
       "hash": "f942abee937",
       "date": "Dec 04, 2026",
@@ -143073,46 +143113,6 @@
       "ccnDelta": 4,
       "miDelta": -8,
       "antipatternsDelta": 2
-    },
-    {
-      "hash": "1753b953190",
-      "date": "Oct 16, 2026",
-      "type": "Maintenance",
-      "message": "task: #3571580 add a generic bundle type entity delete form",
-      "locDelta": -23,
-      "ccnDelta": -1,
-      "miDelta": -10,
-      "antipatternsDelta": -2
-    },
-    {
-      "hash": "40668f03b2d",
-      "date": "Oct 16, 2026",
-      "type": "Bug",
-      "message": "fix: #3617719 Field block does not display placeholder fallback in preview mode",
-      "locDelta": 5,
-      "ccnDelta": 0,
-      "miDelta": -3,
-      "antipatternsDelta": 1
-    },
-    {
-      "hash": "ca18edacfe9",
-      "date": "Oct 16, 2026",
-      "type": "Maintenance",
-      "message": "task: #2448545 Modernize form select option helpers",
-      "locDelta": 12,
-      "ccnDelta": 2,
-      "miDelta": -1,
-      "antipatternsDelta": -1
-    },
-    {
-      "hash": "65625decc4a",
-      "date": "Oct 16, 2026",
-      "type": "Bug",
-      "message": "fix: #3114467 'Negate' form value for condition plugins should be cast to boolea",
-      "locDelta": 1,
-      "ccnDelta": 0,
-      "miDelta": 0,
-      "antipatternsDelta": 1
     }
   ],
   "commitsPerYear": [
@@ -143222,7 +143222,7 @@
     },
     {
       "year": 2026,
-      "commits": 1752
+      "commits": 1762
     }
   ]
 }
