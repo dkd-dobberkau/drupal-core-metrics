@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T09:31:48.753045",
+  "generated": "2026-12-09T09:00:33.838795",
   "commitsMonthly": [
     {
       "date": "2000-05",
@@ -2547,10 +2547,10 @@
     },
     {
       "date": "2026-12",
-      "total": 56,
+      "total": 58,
       "features": 1,
-      "bugs": 30,
-      "maintenance": 25,
+      "bugs": 31,
+      "maintenance": 26,
       "unknown": 0
     }
   ],
@@ -137681,9 +137681,9 @@
     },
     {
       "date": "2026-12",
-      "commit": "db6cf3a0",
+      "commit": "b2875540",
       "production": {
-        "loc": 288976,
+        "loc": 288992,
         "functions": 22759,
         "ccn": {
           "avg": 2.5,
@@ -141707,7 +141707,7 @@
       "antipatterns": {
         "magicKeys": 10111,
         "deepArrays": 6999,
-        "serviceLocators": 2315
+        "serviceLocators": 2313
       },
       "hotspots": [
         {
@@ -142114,6 +142114,26 @@
     }
   ],
   "commits": [
+    {
+      "hash": "b287554016b",
+      "date": "Dec 08, 2026",
+      "type": "Bug",
+      "message": "fix: #3634852 Drupal 12 regression: DependencySerializationTrait should ignore h",
+      "locDelta": 9,
+      "ccnDelta": 4,
+      "miDelta": -8,
+      "antipatternsDelta": 1
+    },
+    {
+      "hash": "37a1457f926",
+      "date": "Dec 08, 2026",
+      "type": "Maintenance",
+      "message": "task: #3615423 Avoid rebuilding the container in tests just to create a director",
+      "locDelta": 7,
+      "ccnDelta": 3,
+      "miDelta": -5,
+      "antipatternsDelta": -2
+    },
     {
       "hash": "db6cf3a0df7",
       "date": "Dec 08, 2026",
@@ -143093,26 +143113,6 @@
       "ccnDelta": 0,
       "miDelta": 0,
       "antipatternsDelta": -1
-    },
-    {
-      "hash": "c8ac3d260c9",
-      "date": "Oct 19, 2026",
-      "type": "Bug",
-      "message": "fix: #3029364 \"None\" Argument Validator for Views Contains an Undefined Variable",
-      "locDelta": 0,
-      "ccnDelta": 1,
-      "miDelta": 0,
-      "antipatternsDelta": 0
-    },
-    {
-      "hash": "89973d2da24",
-      "date": "Oct 16, 2026",
-      "type": "Maintenance",
-      "message": "task: #3223012 oEmbed system should validate that downloaded thumbnails are vali",
-      "locDelta": 22,
-      "ccnDelta": 4,
-      "miDelta": -8,
-      "antipatternsDelta": 2
     }
   ],
   "commitsPerYear": [
@@ -143222,7 +143222,7 @@
     },
     {
       "year": 2026,
-      "commits": 1762
+      "commits": 1764
     }
   ]
 }
