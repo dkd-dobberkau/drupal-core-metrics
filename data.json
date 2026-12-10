@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T09:00:33.838795",
+  "generated": "2026-12-10T12:26:49.622299",
   "commitsMonthly": [
     {
       "date": "2000-05",
@@ -2547,10 +2547,10 @@
     },
     {
       "date": "2026-12",
-      "total": 58,
+      "total": 61,
       "features": 1,
-      "bugs": 31,
-      "maintenance": 26,
+      "bugs": 33,
+      "maintenance": 27,
       "unknown": 0
     }
   ],
@@ -137681,9 +137681,9 @@
     },
     {
       "date": "2026-12",
-      "commit": "b2875540",
+      "commit": "ad604c55",
       "production": {
-        "loc": 288992,
+        "loc": 289012,
         "functions": 22759,
         "ccn": {
           "avg": 2.5,
@@ -141707,7 +141707,7 @@
       "antipatterns": {
         "magicKeys": 10111,
         "deepArrays": 6999,
-        "serviceLocators": 2313
+        "serviceLocators": 2314
       },
       "hotspots": [
         {
@@ -142114,6 +142114,16 @@
     }
   ],
   "commits": [
+    {
+      "hash": "5813b48ef4f",
+      "date": "Dec 09, 2026",
+      "type": "Bug",
+      "message": "fix: #3519400 Update DeprecatedServicePropertyTrait for Drupal 12+",
+      "locDelta": 20,
+      "ccnDelta": 3,
+      "miDelta": -10,
+      "antipatternsDelta": 2
+    },
     {
       "hash": "b287554016b",
       "date": "Dec 08, 2026",
@@ -143103,16 +143113,6 @@
       "ccnDelta": 0,
       "miDelta": 0,
       "antipatternsDelta": -9
-    },
-    {
-      "hash": "a50836dbcfe",
-      "date": "Oct 19, 2026",
-      "type": "Bug",
-      "message": "fix: #3613882 Aggregation settings form builds and submits with different handle",
-      "locDelta": -3,
-      "ccnDelta": 0,
-      "miDelta": 0,
-      "antipatternsDelta": -1
     }
   ],
   "commitsPerYear": [
@@ -143222,7 +143222,7 @@
     },
     {
       "year": 2026,
-      "commits": 1764
+      "commits": 1767
     }
   ]
 }
