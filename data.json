@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T12:26:49.622299",
+  "generated": "2026-12-11T13:18:07.819384",
   "commitsMonthly": [
     {
       "date": "2000-05",
@@ -2547,10 +2547,10 @@
     },
     {
       "date": "2026-12",
-      "total": 61,
+      "total": 65,
       "features": 1,
-      "bugs": 33,
-      "maintenance": 27,
+      "bugs": 35,
+      "maintenance": 29,
       "unknown": 0
     }
   ],
@@ -137681,10 +137681,10 @@
     },
     {
       "date": "2026-12",
-      "commit": "ad604c55",
+      "commit": "79ce6444",
       "production": {
-        "loc": 289012,
-        "functions": 22759,
+        "loc": 289256,
+        "functions": 22780,
         "ccn": {
           "avg": 2.5,
           "p95": 8
@@ -137698,7 +137698,7 @@
       "testLoc": 560,
       "surfaceArea": {
         "pluginTypes": 46,
-        "hooks": 218,
+        "hooks": 219,
         "magicKeys": 276,
         "events": 43,
         "services": 241,
@@ -137888,6 +137888,7 @@
           "hook_field_views_data",
           "hook_field_views_data_alter",
           "hook_field_views_data_views_data_alter",
+          "hook_field_formatter_info_alter",
           "hook_entity_type_alter",
           "hook_config_translation_info",
           "hook_config_schema_info_alter",
@@ -141705,16 +141706,16 @@
         ]
       },
       "antipatterns": {
-        "magicKeys": 10111,
-        "deepArrays": 6999,
-        "serviceLocators": 2314
+        "magicKeys": 10141,
+        "deepArrays": 7011,
+        "serviceLocators": 2312
       },
       "hotspots": [
         {
           "name": "SystemRequirementsHooks::checkRequirements",
           "file": "modules/system/src/Hook/SystemRequirementsHooks.php",
-          "ccn": 195,
-          "loc": 1291,
+          "ccn": 196,
+          "loc": 1300,
           "mi": 0,
           "antipatterns": 88
         },
@@ -142114,6 +142115,36 @@
     }
   ],
   "commits": [
+    {
+      "hash": "79ce6444533",
+      "date": "Dec 10, 2026",
+      "type": "Bug",
+      "message": "fix: #3645568 Drupal 12 upgrade is blocked after downloading text_with_summary",
+      "locDelta": 235,
+      "ccnDelta": 37,
+      "miDelta": -6,
+      "antipatternsDelta": 40
+    },
+    {
+      "hash": "7678796337f",
+      "date": "Dec 10, 2026",
+      "type": "Maintenance",
+      "message": "task: #3645687 Warn users starting from 11.4 or lower that they should upgrade t",
+      "locDelta": 9,
+      "ccnDelta": 1,
+      "miDelta": 0,
+      "antipatternsDelta": 1
+    },
+    {
+      "hash": "19ae01e671e",
+      "date": "Dec 10, 2026",
+      "type": "Bug",
+      "message": "fix: #3645597 Aggregated JS translations fail to be built as file is removed fro",
+      "locDelta": 0,
+      "ccnDelta": -1,
+      "miDelta": 0,
+      "antipatternsDelta": 0
+    },
     {
       "hash": "5813b48ef4f",
       "date": "Dec 09, 2026",
@@ -143083,36 +143114,6 @@
       "ccnDelta": -1,
       "miDelta": 0,
       "antipatternsDelta": 0
-    },
-    {
-      "hash": "ecc5d9423f1",
-      "date": "Oct 24, 2026",
-      "type": "Bug",
-      "message": "fix: #3218381 #file_value_callbacks bypass the TrustedCallbackInterface protecti",
-      "locDelta": 15,
-      "ccnDelta": 1,
-      "miDelta": -3,
-      "antipatternsDelta": -1
-    },
-    {
-      "hash": "cf863a1d55e",
-      "date": "Oct 22, 2026",
-      "type": "Bug",
-      "message": "fix: #2735997 Decimal separator and precision settings unavailable when aggregat",
-      "locDelta": 4,
-      "ccnDelta": 2,
-      "miDelta": -2,
-      "antipatternsDelta": 2
-    },
-    {
-      "hash": "89df3a065de",
-      "date": "Oct 21, 2026",
-      "type": "Bug",
-      "message": "fix: #3631439 Fix plural strings with the same singular as another string",
-      "locDelta": 0,
-      "ccnDelta": 0,
-      "miDelta": 0,
-      "antipatternsDelta": -9
     }
   ],
   "commitsPerYear": [
@@ -143222,7 +143223,7 @@
     },
     {
       "year": 2026,
-      "commits": 1767
+      "commits": 1771
     }
   ]
 }
