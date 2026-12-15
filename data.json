@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T12:00:08.828961",
+  "generated": "2026-12-15T18:02:15.082681",
   "commitsMonthly": [
     {
       "date": "2000-05",
@@ -2547,9 +2547,9 @@
     },
     {
       "date": "2026-12",
-      "total": 67,
-      "features": 1,
-      "bugs": 37,
+      "total": 70,
+      "features": 2,
+      "bugs": 39,
       "maintenance": 29,
       "unknown": 0
     }
@@ -137681,7 +137681,7 @@
     },
     {
       "date": "2026-12",
-      "commit": "77619593",
+      "commit": "b34626c9",
       "production": {
         "loc": 289268,
         "functions": 22780,
@@ -142116,6 +142116,16 @@
   ],
   "commits": [
     {
+      "hash": "b34626c95a7",
+      "date": "Dec 15, 2026",
+      "type": "Feature",
+      "message": "feat: #3607162 The recipe unpacker should store the unpacked version of the reci",
+      "locDelta": 15,
+      "ccnDelta": 3,
+      "miDelta": -1,
+      "antipatternsDelta": 0
+    },
+    {
       "hash": "8c95ef9764b",
       "date": "Dec 12, 2026",
       "type": "Bug",
@@ -143104,16 +143114,6 @@
       "ccnDelta": 9,
       "miDelta": -18,
       "antipatternsDelta": 0
-    },
-    {
-      "hash": "8582e13b5f5",
-      "date": "Oct 26, 2026",
-      "type": "Maintenance",
-      "message": "task: #3575547 Deprecate StatementPrefetchIterator",
-      "locDelta": 37,
-      "ccnDelta": 4,
-      "miDelta": -14,
-      "antipatternsDelta": 0
     }
   ],
   "commitsPerYear": [
@@ -143223,7 +143223,7 @@
     },
     {
       "year": 2026,
-      "commits": 1773
+      "commits": 1776
     }
   ]
 }
