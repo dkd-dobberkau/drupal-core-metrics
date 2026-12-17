@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T10:56:56.478205",
+  "generated": "2026-12-17T04:16:33.837509",
   "commitsMonthly": [
     {
       "date": "2000-05",
@@ -2547,10 +2547,10 @@
     },
     {
       "date": "2026-12",
-      "total": 72,
+      "total": 74,
       "features": 2,
-      "bugs": 40,
-      "maintenance": 30,
+      "bugs": 41,
+      "maintenance": 31,
       "unknown": 0
     }
   ],
@@ -137681,10 +137681,10 @@
     },
     {
       "date": "2026-12",
-      "commit": "00941a2a",
+      "commit": "65bc679a",
       "production": {
-        "loc": 289268,
-        "functions": 22780,
+        "loc": 289440,
+        "functions": 22787,
         "ccn": {
           "avg": 2.5,
           "p95": 8
@@ -141708,7 +141708,7 @@
       "antipatterns": {
         "magicKeys": 10141,
         "deepArrays": 7011,
-        "serviceLocators": 2312
+        "serviceLocators": 2317
       },
       "hotspots": [
         {
@@ -142008,6 +142008,14 @@
           "antipatterns": 0
         },
         {
+          "name": "FieldResolver::resolveInternalEntityQueryPath",
+          "file": "modules/jsonapi/src/Context/FieldResolver.php",
+          "ccn": 35,
+          "loc": 111,
+          "mi": 53,
+          "antipatterns": 0
+        },
+        {
           "name": "Column::validate",
           "file": "lib/Drupal/Core/Database/SchemaDefinition/Column.php",
           "ccn": 34,
@@ -142046,14 +142054,6 @@
           "loc": 105,
           "mi": 55,
           "antipatterns": 29
-        },
-        {
-          "name": "FieldResolver::resolveInternalEntityQueryPath",
-          "file": "modules/jsonapi/src/Context/FieldResolver.php",
-          "ccn": 32,
-          "loc": 99,
-          "mi": 56,
-          "antipatterns": 0
         },
         {
           "name": "NodeTokensHooks::tokens",
@@ -142115,6 +142115,16 @@
     }
   ],
   "commits": [
+    {
+      "hash": "65bc679a855",
+      "date": "Dec 16, 2026",
+      "type": "Bug",
+      "message": "fix: SA-CORE-2026-020",
+      "locDelta": 172,
+      "ccnDelta": 53,
+      "miDelta": -57,
+      "antipatternsDelta": 5
+    },
     {
       "hash": "b34626c95a7",
       "date": "Dec 15, 2026",
@@ -143104,16 +143114,6 @@
       "ccnDelta": 23,
       "miDelta": -39,
       "antipatternsDelta": 0
-    },
-    {
-      "hash": "0a04f467c34",
-      "date": "Oct 27, 2026",
-      "type": "Feature",
-      "message": "feat: #3594338 Add a command to import configuration",
-      "locDelta": 76,
-      "ccnDelta": 9,
-      "miDelta": -18,
-      "antipatternsDelta": 0
     }
   ],
   "commitsPerYear": [
@@ -143223,7 +143223,7 @@
     },
     {
       "year": 2026,
-      "commits": 1778
+      "commits": 1780
     }
   ]
 }
