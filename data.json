@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T05:10:29.575545",
+  "generated": "2026-12-23T04:31:17.775809",
   "commitsMonthly": [
     {
       "date": "2000-05",
@@ -2547,10 +2547,10 @@
     },
     {
       "date": "2026-12",
-      "total": 90,
+      "total": 93,
       "features": 3,
-      "bugs": 44,
-      "maintenance": 43,
+      "bugs": 46,
+      "maintenance": 44,
       "unknown": 0
     }
   ],
@@ -137681,10 +137681,10 @@
     },
     {
       "date": "2026-12",
-      "commit": "5387fbc6",
+      "commit": "2fd326b2",
       "production": {
-        "loc": 289493,
-        "functions": 22789,
+        "loc": 289507,
+        "functions": 22790,
         "ccn": {
           "avg": 2.5,
           "p95": 8
@@ -141706,7 +141706,7 @@
         ]
       },
       "antipatterns": {
-        "magicKeys": 10141,
+        "magicKeys": 10142,
         "deepArrays": 7011,
         "serviceLocators": 2318
       },
@@ -142115,6 +142115,26 @@
     }
   ],
   "commits": [
+    {
+      "hash": "bb8d4a45b8f",
+      "date": "Dec 22, 2026",
+      "type": "Bug",
+      "message": "fix: #3638000 dr cache:rebuild, --url and DRUPAL_URI do not select the site in a",
+      "locDelta": 12,
+      "ccnDelta": 3,
+      "miDelta": 1,
+      "antipatternsDelta": 0
+    },
+    {
+      "hash": "4499f33a375",
+      "date": "Dec 22, 2026",
+      "type": "Bug",
+      "message": "fix: #3119290 Views string filtering is capped to 128 characters limit",
+      "locDelta": 1,
+      "ccnDelta": 0,
+      "miDelta": -1,
+      "antipatternsDelta": 1
+    },
     {
       "hash": "e870d02f951",
       "date": "Dec 20, 2026",
@@ -143094,26 +143114,6 @@
       "ccnDelta": 9,
       "miDelta": -11,
       "antipatternsDelta": 0
-    },
-    {
-      "hash": "e28908b62c7",
-      "date": "Nov 06, 2026",
-      "type": "Bug",
-      "message": "fix: #3634917 [random test failure] \u201ccache_file_parsing\u201d table does not exist in",
-      "locDelta": 3,
-      "ccnDelta": 1,
-      "miDelta": 0,
-      "antipatternsDelta": 1
-    },
-    {
-      "hash": "b93b7840566",
-      "date": "Nov 04, 2026",
-      "type": "Unknown",
-      "message": "Revert \"task: #2171395 OptionsWidgetBase should use WidgetInterface::massageForm",
-      "locDelta": -8,
-      "ccnDelta": -5,
-      "miDelta": -8,
-      "antipatternsDelta": -1
     }
   ],
   "commitsPerYear": [
@@ -143223,7 +143223,7 @@
     },
     {
       "year": 2026,
-      "commits": 1796
+      "commits": 1799
     }
   ]
 }
